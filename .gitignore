@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+backend/storage/
+backend/smart_alert.db
+frontend/node_modules/
+frontend/dist/
